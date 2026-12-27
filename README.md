@@ -9,7 +9,7 @@ I analyzed the Olist Brazilian e-commerce dataset to see how late deliveries aff
  - I used Excel to verify my SQL results with formulas and pivot tables 
  - I used Power bi to build the dashboard of the key results 
 
-## Questions Answered 
+## Business Questions 
 
 1. What percent of delivered orders arrived after the estimated delivery date ?
 2. What is the average number of days from purchase to delivery ?
