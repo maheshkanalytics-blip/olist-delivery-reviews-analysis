@@ -1,7 +1,9 @@
 # olist-delivery-reviews-analysis
-SQL ,  Excel , Power bi analysis of delivery days and review scores 
+SQL, Excel, Power Bi analysis of delivery days and review scores 
 
 I analyzed the Olist Brazilian e-commerce dataset to see how late deliveries affect customer reviews. Late orders averaged 2.57 stars, while on-time orders averaged 4.29.
+
+![Dashboard](olist_dashboard.png)
 
 ## Tools used 
 
