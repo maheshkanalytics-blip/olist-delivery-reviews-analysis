@@ -29,4 +29,15 @@ I analyzed the Olist Brazilian e-commerce dataset to see how late deliveries aff
 - 99.33% of delivred orders got a review . that is 95824 out of 96470 . Only 646 orders have no review.
 - 57.77% of reviews are 5 stars that is 57001 out of 98673 reviews.
 - 11.52% reviews are one stars that is 11366 out of 98673 reviews.
-- Late orders get much worse reviews. On time orders average is 4.29 stars , late orders average 2.57 stars and about 1.7 stars lower. 
+- Late orders get much worse reviews. On time orders average is 4.29 stars , late orders average 2.57 stars and about 1.7 stars lower.
+
+## Data cleaning decisions
+
+- kept only delivered orders ,96478 beacuse cancelled and shipped orders never arrived.
+- Excluded 8 delivered orders with no delivery date , because the late and early can't be calculated . 96470 orders.
+- Ignored carrier date erros (166 , 23 and 1359 orders), beacuse no question uses the carrier date.
+- Ignored 14 delivered orders with no approved date and 2 with no carrier date , because no question uses these columns.
+- Left out months with fewer then 100 orders , because their percent are misleading and months use the purchase date.
+- kept latest review for each order , 98673 reviews , and 551 older repeats were left out.
+- Cleaned only the orders and reviews , because the questions use only those. Other tables are not cleaned for now.
+- Kept 298 orders that took over 60 days , because they are real slow deliveries.
