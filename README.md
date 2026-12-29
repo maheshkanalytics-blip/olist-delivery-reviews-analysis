@@ -47,3 +47,5 @@ I analyzed the Olist Brazilian e-commerce dataset to see how late deliveries aff
 ## Excel File 
 The Excel file is in google drive , Because the file size is too big , and in the file there are pivot tables that check SQL results.
 https://docs.google.com/spreadsheets/d/1R10uBhol4gEKsfmg99TIes8_wBbxNjuM/edit?usp=sharing&ouid=117886383931661300407&rtpof=true&sd=true
+
+![Excel Pivot](excel_pivot.png)
