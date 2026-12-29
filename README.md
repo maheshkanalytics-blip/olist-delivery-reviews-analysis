@@ -43,3 +43,7 @@ I analyzed the Olist Brazilian e-commerce dataset to see how late deliveries aff
 - kept latest review for each order , 98673 reviews , and 551 older repeats were left out.
 - Cleaned only the orders and reviews , because the questions use only those. Other tables are not cleaned for now.
 - Kept 298 orders that took over 60 days , because they are real slow deliveries.
+
+## Excel File 
+The Excel file is in google drive , Because the file size is too big , and in the file there are pivot tables that check SQL results.
+https://docs.google.com/spreadsheets/d/1R10uBhol4gEKsfmg99TIes8_wBbxNjuM/edit?usp=sharing&ouid=117886383931661300407&rtpof=true&sd=true
